@@ -1,0 +1,62 @@
+.bnrSec {
+    height: 100vh;
+    background: url("./assets/bnr.webp");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: top;
+    display: flex;
+    align-items: center;
+    @media(max-width:991px){
+        text-align: center;
+        padding: 70px 0px;
+        height: initial;
+        background: #000;
+    }
+
+    .bnrSecTlt {
+        -webkit-text-fill-color: transparent;
+        background: -webkit-linear-gradient(90deg, #FF8B00, #F4CF1B);
+        -webkit-background-clip: text;
+        font-size: 70px;
+        font-weight: 700;
+        letter-spacing: 2px;
+        font-family: Anton, sans-serif;
+
+        @media(max-width:1399px) {
+            font-size: 60px;
+        }
+
+        @media(max-width:767px) {
+            font-size: 50px;
+        }
+    }
+
+    .bnrSecCnt {
+        font-size: 17px;
+        font-weight: 200;
+        color: #d9d9d9;
+
+        @media(max-width:1399px) {
+            font-size: 16px;
+        }
+    }
+
+    .bntBtn {
+        background: linear-gradient(180deg, #f5d51a -16.15%, #f4931f 88.35%);
+        border: 0;
+        border-radius: 30px;
+        color: #fff;
+        font-size: 17px;
+        font-weight: 500;
+        padding: 15px 20px;
+        margin-top: 30px;
+        display: table;
+        @media(max-width:1399px){
+            font-size: 16px;
+        }
+        @media(max-width:991px){
+            margin: 0 auto;
+        }
+       
+    }
+}

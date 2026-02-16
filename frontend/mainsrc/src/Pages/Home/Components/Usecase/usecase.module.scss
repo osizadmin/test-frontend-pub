@@ -1,0 +1,117 @@
+.useCasesSection {
+  padding: 100px 0px;
+  @media(max-width:991px){
+    padding: 0px 0px 50px 0px;
+  }
+
+  .gradTxt {
+    -webkit-text-fill-color: transparent;
+    background: -webkit-linear-gradient(90deg, #FF8B00, #F4CF1B);
+    -webkit-background-clip: text;
+    font-size: 50px !important;
+    font-weight: bold;
+    line-height: initial;
+    letter-spacing: 2px;
+    font-family: Anton, sans-serif;
+    text-align: center;
+
+    @media(max-width:1399px) {
+      font-size: 45px;
+    }
+
+    @media(max-width:767px) {
+      font-size: 35px;
+    }
+  }
+
+  .useCaseLogo {
+    img {
+      position: absolute;
+      left: 0px;
+      right: 0px;
+      margin: 0 auto;
+      top: 110px;
+      max-width: 50%;
+    }
+
+    @media(max-width:991px) {
+      display: none;
+    }
+  }
+
+  @media(min-width:992px) {
+    .useCasesGrid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      grid-template-rows: repeat(2, auto);
+      gap: 30px;
+      justify-items: center;
+      align-items: center;
+      position: relative;
+      margin-top: 200px;
+    }
+  }
+
+
+  .useCaseCard {
+    background: rgba(255, 255, 255, 0.05);
+    padding: 20px;
+    border-radius: 12px;
+    border: 1px solid rgba(255, 204, 51, 0.4);
+    text-align: center;
+
+    @media(min-width:992px) {
+      min-height: 150 px;
+      width: 100%;
+      max-width: 300px;
+    }
+     @media(max-width:991px) {
+      margin-top: 20px;
+     }
+  }
+
+  @media(min-width:992px) {
+    .useCaseCard img {
+      width: 60px;
+      height: 60px;
+      margin-bottom: 15px;
+      object-fit: contain;
+      margin-top: -50px;
+     
+    }
+  }
+
+   @media(max-width:991px) {
+    .useCaseCard img {
+      display: none;
+    }
+  }
+
+  .useCaseCard h3 {
+    color: #ffc107;
+    font-size: 22px;
+    margin-bottom: 8px;
+    font-family: Anton, sans-serif;
+    letter-spacing: 2px;
+
+    @media(max-width:1399px) {
+      font-size: 20px;
+    }
+  }
+
+  .useCaseCard p {
+    font-size: 17px;
+    color: rgb(217, 217, 217);
+
+    @media(max-width:1399px) {
+      font-size: 16px;
+    }
+  }
+
+  @media(min-width:992px) {
+    .mtSec {
+      margin-top: -200px;
+    }
+  }
+
+}

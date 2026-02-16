@@ -1,0 +1,49 @@
+.Banner_Wrapper {
+    background-image: url(./images/banner.webp);
+    height: 100vh;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    background-color: #060606;
+    @media(max-width:991px){
+        height: initial;
+        padding: 100px 0px 50px 0px;
+        text-align: center;
+        background: #060606;
+    }
+    .brnSubTlt{
+        font-size: 17px;
+       font-weight: 600;
+       color: #fff;
+        @media(max-width:1399px){
+            font-size: 16px;
+        }
+    }
+    .gradTxt {
+        -webkit-text-fill-color: transparent;
+        background: -webkit-linear-gradient(90deg, #FF8B00, #F4CF1B);
+        -webkit-background-clip: text;
+        font-size: 50px;
+        font-weight: 500;
+        letter-spacing: 1px;
+        line-height: 1.2;
+        font-family: Anton,sans-serif;
+        @media(max-width:1399px){
+            font-size: 45px;
+        }
+        @media(max-width:767px){
+            font-size: 35px;
+        }
+    }
+    .brnCnt{
+       font-size: 17px;
+       font-weight: 200;
+       color: #d9d9d9;
+        @media(max-width:1399px){
+            font-size: 16px;
+        }
+    }
+
+}

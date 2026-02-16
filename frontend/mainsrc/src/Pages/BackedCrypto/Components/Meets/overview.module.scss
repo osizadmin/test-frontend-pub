@@ -1,0 +1,58 @@
+.WtSec {
+    padding: 100px 0px 70px 0px;
+
+    @media(max-width:991px) {
+        text-align: center;
+        padding: 50px 0px;
+
+    }
+
+    .WtSecBg {
+        background: linear-gradient(#000000, #120F0F);
+        padding: 30px;
+        border: 1px solid #FD9605;
+        border-radius: 30px;
+         text-align: center;
+
+        .WtSecSubCnt {
+            font-size: 17px;
+            line-height: 1.7;
+            font-weight: 600;
+            color: #fff;
+
+            @media(max-width:1399px) {
+                font-size: 16px;
+                line-height: 1.6;
+            }
+        }
+    }
+
+
+    .gradTxt {
+         -webkit-text-fill-color: transparent;
+        background: -webkit-linear-gradient(90deg, #FF8B00, #F4CF1B);
+        -webkit-background-clip: text;
+        font-size: 45px;
+        font-weight: 500;
+        letter-spacing: 1px;
+        font-family: Anton,sans-serif;
+        @media(max-width:1399px){
+            font-size: 40px;
+        }
+        @media(max-width:767px){
+            font-size: 35px;
+        }
+    }
+
+    .WtSecCnt {
+        font-size: 17px;
+        line-height: 1.7;
+        font-weight: 300;
+        color: #d9d9d9;
+
+        @media(max-width:1399px) {
+            font-size: 16px;
+            line-height: 1.6;
+        }
+    }
+}

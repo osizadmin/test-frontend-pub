@@ -1,0 +1,165 @@
+// Font face import
+@font-face {
+    font-family: 'HelveticaNeueRoman-400';
+    src: url(../fonts/helvetica-neue-roman-400.eot);
+    src: url(../fonts/helvetica-neue-roman-400.eot?#iefix) format('embedded-opentype'), url(../fonts/helvetica-neue-roman-400.otf) format('otf'), url(../fonts/helvetica-neue-roman-400.svg#helvetica-neue-roman-400) format('svg'), url(../fonts/helvetica-neue-roman-400.ttf) format('truetype'), url(../fonts/helvetica-neue-roman-400.woff2) format('woff2'), url(../fonts/helvetica-neue-roman-400.woff) format('woff');
+}
+
+// Font face import End 
+$prmy-bg: #0A0A0A;
+$bg-1:#FDFCE7;
+$btn-bg:linear-gradient(180deg, #CE1C23 0%, #A71218 100%);
+$scndry-bg: linear-gradient(180deg, #FFDD2E 0%, #FFBC00 100%);
+$color-white: #FFFFFF;
+$color-black:#000;
+$prmy-color:#96F0FF;
+$scndry-color:#CE1C23;
+$txt-color1:#D9D9D9;
+$txt-color2:#ffffff99;
+$brd-color1:rgba(255, 255, 255, 0.06);
+$db-bg:#FAFBFA;
+$greyTxt: rgba(255, 255, 255, 0.75);
+// Mixin variables Scss 
+@import url('https://fonts.cdnfonts.com/css/helvetica-neue-55');
+@mixin anton {
+    font-family: "Anton", sans-serif;
+}
+
+@mixin helvetica {
+    font-family: 'HelveticaNeueRoman-400', sans-serif;
+}
+
+@mixin btn-flx-center {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+@mixin flx-center {
+    display: flex;
+    align-items: center;
+}
+
+@mixin flx-al-btwn-wrp {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+@mixin text_14 {
+    font-size: 14px;
+    font-style: normal;
+    line-height: normal;
+}
+
+@mixin text14($number: 400) {
+    @include text_14;
+    font-weight: $number;
+}
+
+@mixin text_15 {
+    font-size: 15px;
+    font-style: normal;
+    line-height: normal;
+}
+
+@mixin text15($number: 400) {
+    @include text_15;
+    font-weight: $number;
+}
+
+@mixin text_16 {
+    font-size: 16px;
+    font-style: normal;
+    line-height: normal;
+}
+
+@mixin text16($number: 400) {
+    @include text_16;
+    font-weight: $number;
+}
+
+@mixin text_18 {
+    font-size: 18px;
+    font-style: normal;
+    line-height: normal;
+}
+
+@mixin text18($number: 400) {
+    @include text_18;
+    font-weight: $number;
+}
+
+@mixin text_20 {
+    font-size: 20px;
+    font-style: normal;
+    line-height: normal;
+}
+
+@mixin text20($number: 400) {
+    @include text_20;
+    font-weight: $number;
+}
+
+@mixin text_22 {
+    font-size: 22px;
+    font-style: normal;
+    line-height: normal;
+}
+
+@mixin text22($number: 400) {
+    @include text_22;
+    font-weight: $number;
+}
+
+@mixin text_24 {
+    font-size: 24px;
+    font-style: normal;
+    line-height: normal;
+}
+
+@mixin text24($number: 400) {
+    @include text_24;
+    font-weight: $number;
+}
+
+@mixin text_26 {
+    font-size: 26px;
+    font-style: normal;
+    line-height: normal;
+}
+
+@mixin text26($number: 400) {
+    @include text_26;
+    font-weight: $number;
+}
+
+@mixin text_28 {
+    font-size: 28px;
+    font-style: normal;
+    line-height: normal;
+}
+
+@mixin text28($number: 400) {
+    @include text_28;
+    font-weight: $number;
+}
+
+@mixin trans04s {
+    transition: .4s all ease-in-out;
+}
+
+@mixin trans06s {
+    transition: .6s all ease-in-out;
+}
+
+@mixin TxtGrndnt {
+    background: linear-gradient(360deg, #FFFFFF 38.46%, rgba(255, 255, 255, 0) 113.85%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    -text-fill-color: transparent;
+}
+
+// Mixin variables Scss End

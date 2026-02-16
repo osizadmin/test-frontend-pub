@@ -1,0 +1,2 @@
+"use strict";(self.webpackChunkico2=self.webpackChunkico2||[]).push([[58],{4058:(e,o,t)=>{t.r(o),t.d(o,{WebSocket:()=>n});const n=function(){if("undefined"!==typeof WebSocket)return WebSocket;if("undefined"!==typeof global.WebSocket)return global.WebSocket;if("undefined"!==typeof window.WebSocket)return window.WebSocket;if("undefined"!==typeof self.WebSocket)return self.WebSocket;throw new Error("`WebSocket` is not supported in this environment")}()}}]);
+//# sourceMappingURL=58.eeb1d0a3.chunk.js.map

@@ -1,0 +1,102 @@
+.tokenomicsSection {
+  color: #fff;
+  position: relative;
+  z-index: 1;
+  background: url(./images/bg.webp);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  padding: 100px 0px;
+  @media(max-width:991px){
+    padding: 0px 0px 70px 0px;
+  }
+
+  .gradTxt {
+    -webkit-text-fill-color: transparent;
+    background: -webkit-linear-gradient(90deg, #FF8B00, #F4CF1B);
+    -webkit-background-clip: text;
+    font-size: 50px !important;
+    font-weight: bold;
+    line-height: initial;
+    letter-spacing: 2px;
+    font-family: Anton, sans-serif;
+
+    @media(max-width:1399px) {
+      font-size: 45px;
+    }
+
+    @media(max-width:767px) {
+      font-size: 35px;
+    }
+  }
+
+  .title {
+    font-size: 36px;
+    font-weight: bold;
+    color: #ffa800;
+    margin-bottom: 50px;
+    text-align: center;
+    font-family: Anton, sans-serif;
+    letter-spacing: 2px;
+  }
+
+  .tokenDetails {
+    margin-bottom: 40px;
+
+    .tokenBox {
+      background: linear-gradient(90deg, #000 0%, #282828 50%, #000 100%);
+      padding: 20px;
+      position: relative;
+      margin-top: 15px;
+      text-align: center;
+
+      &:after {
+        content: url('./images/line-xs.png');
+        position: absolute;
+        bottom: -21px;
+        left: 50%;
+        transform: translateX(-50%);
+      }
+
+      &:before {
+        content: url('./images/line-xs.png');
+        position: absolute;
+        top: -15px;
+        left: 50%;
+        transform: translateX(-50%);
+      }
+
+      h3 {
+        font-size: 22px;
+        color: #fff;
+        margin-bottom: 10px;
+        font-family: Anton, sans-serif;
+        letter-spacing: 2px;
+
+        @media(max-width:1399px) {
+          font-size: 20px;
+        }
+      }
+
+      p {
+        font-size: 17px;
+        color: rgb(217, 217, 217);
+
+        @media(max-width:1399px) {
+          font-size: 16px;
+        }
+      }
+    }
+  }
+
+  .description {
+    font-size: 17px;
+    color: rgb(217, 217, 217);
+    max-width: 800px;
+    margin: 0 auto;
+    line-height: 1.6;
+    text-align: center;
+  }
+}

@@ -1,0 +1,93 @@
+.BeneSec {
+    padding: 70px 0px;
+    @media(max-width:991px){
+    padding: 0px 0px 50px 0px;
+  }
+
+    .gradTxt {
+        -webkit-text-fill-color: transparent;
+        background: -webkit-linear-gradient(90deg, #FF8B00, #F4CF1B);
+        -webkit-background-clip: text;
+        font-size: 50px !important;
+        font-weight: bold;
+        line-height: initial;
+        letter-spacing: 2px;
+        font-family: Anton, sans-serif;
+
+        @media(max-width:1399px) {
+            font-size: 45px;
+        }
+
+        @media(max-width:767px) {
+            font-size: 35px;
+        }
+    }
+
+    .secOut {
+        display: flex;
+        gap: 20px;
+        margin-top: 20px;
+        padding: 10px;
+
+        .secNum {
+            font-size: 40px;
+            font-weight: bold;
+            -webkit-text-fill-color: transparent;
+            background: -webkit-linear-gradient(266deg, #F7B019, #fff);
+            -webkit-background-clip: text;
+            font-family: Anton, sans-serif;
+            letter-spacing: 2px;
+        }
+
+        .secTit {
+            font-size: 20px;
+            font-weight: 500;
+            font-family: Anton, sans-serif;
+            letter-spacing: 2px;
+        }
+
+        .secP {
+            color: rgb(217, 217, 217);
+        }
+
+
+    }
+
+    .secLine {
+        position: relative;
+        height: 2px;
+        background: linear-gradient(to right, #F8B019, #000);
+        margin: 10px 0;
+        border-radius: 2px;
+    }
+
+    .secLine::before {
+        content: '';
+        position: absolute;
+        top: 50%;
+        left: 0;
+        transform: translate(-50%, -50%);
+        width: 12px;
+        height: 12px;
+        background-color: #F8B019;
+        border-radius: 50%;
+        box-shadow: 0 0 5px #F8B019;
+    }
+
+    .Banner_Inr {
+        position: relative;
+        .posDiv {
+            img {
+                position: absolute;
+                @media(max-width:1399px){
+                    max-width: 50%;
+                }
+            }
+            @media(max-width:991px){
+                display: none;
+            }
+
+        }
+    }
+
+}

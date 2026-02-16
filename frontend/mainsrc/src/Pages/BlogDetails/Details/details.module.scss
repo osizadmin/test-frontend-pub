@@ -1,0 +1,191 @@
+.detSec {
+    padding: 100px 0px;
+    position: relative;
+
+    .detDiv {
+        padding: 50px;
+        border: 1px solid #434343;
+        border-radius: 20px;
+        background: #1e1e1e;
+
+        @media(max-width:991px) {
+            padding: 20px;
+        }
+
+        @media(max-width:767px) {
+            padding: 10px;
+        }
+
+        .detImg {
+            border-radius: 20px;
+            margin-top: 20px;
+        }
+
+        .detDivTlt {
+            font-family: Anton, sans-serif;
+            font-size: 40px;
+            letter-spacing: 1px;
+
+            @media(max-width:1399px) {
+                font-size: 35px;
+            }
+
+            @media(max-width:767px) {
+                font-size: 30px;
+            }
+        }
+
+        h2 {
+            font-size: 35px;
+            font-weight: 600;
+            color: #fff;
+            margin-top: 40px;
+
+            @media(max-width:1399px) {
+                font-size: 30px;
+            }
+
+            @media(max-width:767px) {
+                font-size: 25px;
+            }
+        }
+
+        h3 {
+            font-size: 30px;
+            font-weight: 600;
+            color: #fff;
+            margin-top: 40px;
+
+            @media(max-width:1399px) {
+                font-size: 25px;
+            }
+
+            @media(max-width:767px) {
+                font-size: 20px;
+            }
+        }
+
+        h4 {
+            font-size: 25px;
+            font-weight: 600;
+            color: #fff;
+            margin-top: 40px;
+
+            @media(max-width:1399px) {
+                font-size: 22px;
+            }
+
+            @media(max-width:767px) {
+                font-size: 18px;
+            }
+        }
+
+        h5,
+        h6 {
+            font-size: 22px;
+            font-weight: 600;
+            color: #fff;
+            margin-top: 40px;
+
+            @media(max-width:1399px) {
+                font-size: 20px;
+            }
+
+            @media(max-width:767px) {
+                font-size: 18px;
+            }
+        }
+
+        p {
+            font-size: 17px;
+            color: #fff;
+            font-weight: 300;
+
+            @media(max-width: 1399px) {
+                font-size: 16px;
+            }
+
+            @media(max-width:767px) {
+                text-align: justify;
+            }
+        }
+
+        b,
+        strong {
+            font-size: 17px;
+            color: #fff;
+            font-weight: 700;
+
+            @media(max-width: 1399px) {
+                font-size: 16px;
+            }
+        }
+
+        ul {
+            padding-left: 20px;
+
+            li {
+                margin-top: 10px;
+                list-style: disc;
+            }
+        }
+    }
+
+    .detTable {
+        border: 1px solid #434343;
+        text-align: center;
+        padding: 15px;
+        border-radius: 20px;
+        background: #1e1e1e;
+
+        .detTableTlt {
+            font-size: 20px;
+            font-weight: 700;
+            background: linear-gradient(90deg, #ffeed9, #fff5c3);
+            color: #000;
+            padding: 10px;
+
+            @media(max-width:1399px) {
+                font-size: 18px;
+            }
+        }
+
+        ul {
+            padding-left: 20px;
+
+            li {
+                text-align: left;
+                margin-bottom: 15px;
+                list-style: auto;
+
+                a {
+                    font-size: 17px;
+                    font-weight: 500;
+                    color: #fff;
+                }
+            }
+        }
+    }
+
+    .detSoci {
+        margin-top: 50px;
+        border: 1px solid #434343;
+        padding: 15px;
+        border-radius: 20px;
+        background: #1e1e1e;
+
+        .detSociTlt {
+            font-size: 17px;
+            font-weight: 700;
+            color: #fff;
+
+            @media(max-width:1399px) {
+                font-size: 16px;
+            }
+
+            @media(max-width:991px) {
+                display: none;
+            }
+        }
+    }
+}

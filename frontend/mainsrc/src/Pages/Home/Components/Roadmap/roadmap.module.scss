@@ -1,0 +1,51 @@
+.WtSec {
+    padding: 100px 0px 70px 0px;
+    @media(max-width:991px){
+    padding: 0px 0px 50px 0px;
+  }
+
+
+    .WtSecTlt {
+        -webkit-text-fill-color: transparent;
+        background: -webkit-linear-gradient(90deg, #FF8B00, #F4CF1B);
+        -webkit-background-clip: text;
+        font-size: 50px;
+        font-weight: 700;
+        font-family: Anton, sans-serif;
+        letter-spacing: 2px;
+        line-height: initial;
+
+        @media(max-width:1399px) {
+            font-size: 45px;
+        }
+
+        @media(max-width:767px) {
+            font-size: 35px;
+        }
+    }
+
+    .WtSecCnt {
+        font-size: 17px;
+        line-height: 1.7;
+        font-weight: 300;
+        color: #d9d9d9;
+
+        @media(max-width:1399px) {
+            font-size: 16px;
+            line-height: 1.6;
+        }
+    }
+    ul{
+        padding-left: 20px;
+        li{
+            list-style: circle;
+            margin-top: 10px;
+            color: #d9d9d9;
+        }
+    }
+    img{
+        @media(max-width:991px){
+            display: none;
+        }
+    }
+}

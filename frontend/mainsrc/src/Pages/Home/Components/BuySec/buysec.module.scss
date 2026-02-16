@@ -1,0 +1,76 @@
+.BuySec {
+  padding: 100px 0px;
+   @media(max-width:991px){
+    padding: 0px 0px 50px 0px;
+   }
+
+  .Buy_Inr {
+    background: url(./images/bg.webp);
+    height: 550px;
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: center;
+
+    padding: 100px 40px;
+    @media(max-width:991px){
+      background: none;
+      height: initial;
+      text-align: center;
+      padding: 0px;
+    }
+
+    .secTit {
+    
+      font-size: 40px;
+      font-weight: 700;
+      font-family: Anton, sans-serif;
+      letter-spacing: 2px;
+      line-height: initial;
+
+      @media(max-width:1399px) {
+        font-size: 35px;
+      }
+
+      @media(max-width:767px) {
+        font-size: 30px;
+      }
+    }
+
+    .tknmsConLn {
+      margin-top: 50px;
+    }
+
+    .tknmsCon::before {
+      border: none;
+    }
+
+    .clr1 {
+      color: #F4CF1B;
+    }
+
+    .clr2 {
+      color: #FF8B00;
+    }
+  }
+
+  .gradTxt {
+    -webkit-text-fill-color: transparent;
+    background: -webkit-linear-gradient(90deg, #FF8B00, #F4CF1B);
+    -webkit-background-clip: text;
+    font-size: 50px;
+    font-weight: 700;
+    font-family: Anton, sans-serif;
+    letter-spacing: 2px;
+    line-height: initial;
+
+    @media(max-width:1399px) {
+      font-size: 45px;
+    }
+
+    @media(max-width:767px) {
+      font-size: 35px;
+    }
+
+  }
+
+}

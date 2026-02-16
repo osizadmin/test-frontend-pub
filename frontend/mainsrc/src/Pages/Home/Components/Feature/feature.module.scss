@@ -1,0 +1,30 @@
+.FeatSec {
+    padding: 0px 0px;
+    @media(max-width:991px){
+    padding: 0px 0px 50px 0px;
+  }
+
+    .gradTxt {
+        -webkit-text-fill-color: transparent;
+        background: -webkit-linear-gradient(90deg, #FF8B00, #F4CF1B);
+        -webkit-background-clip: text;
+        font-size: 50px !important;
+        font-weight: bold;
+        line-height: initial;
+        letter-spacing: 2px;
+        font-family: Anton, sans-serif;
+         @media(max-width:1399px) {
+            font-size: 45px;
+        }
+
+        @media(max-width:767px) {
+            font-size: 35px;
+        }
+    }
+    :global(.wwdPr){
+        font-size: 17px;
+        @media(max-width:1399px){
+            font-size: 16px;
+        }
+    }
+}

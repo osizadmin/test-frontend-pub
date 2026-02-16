@@ -1,0 +1,93 @@
+.trenSec {
+    padding: 50px 0px;
+
+    .trenSecTlt {
+        -webkit-text-fill-color: transparent;
+        background: -webkit-linear-gradient(90deg, #FF8B00, #F4CF1B);
+        -webkit-background-clip: text;
+        font-size: 50px !important;
+        font-weight: bold;
+        line-height: initial;
+        letter-spacing: 2px;
+        font-family: Anton, sans-serif;
+        text-align: center;
+
+        @media(max-width:1399px) {
+            font-size: 45px;
+        }
+
+        @media(max-width:767px) {
+            font-size: 35px;
+        }
+    }
+
+    .trenLst {
+        padding: 20px;
+        margin-top: 20px;
+        border: 1px solid #515151;
+        border-radius: 20px;
+
+        .trenLstTlt {
+            font-size: 22px;
+            font-weight: 500;
+            letter-spacing: 1px;
+            display: -webkit-box;
+            -webkit-line-clamp: 2;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+            text-overflow: ellipsis;
+             font-family: Anton, sans-serif;
+
+            @media(max-width:1399px) {
+                font-size: 20px;
+            }
+
+        }
+
+        img {
+            border-radius: 20px;
+        }
+
+        .trenLstCnt {
+            font-size: 17px;
+            font-weight: 300;
+            margin-top: 20px;
+            display: -webkit-box;
+            -webkit-line-clamp: 3;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+            text-overflow: ellipsis;
+
+            @media(max-width:1399px) {
+                font-size: 16px;
+            }
+        }
+
+        a {
+            font-size: 17px;
+            font-weight: 300;
+            margin-top: 20px;
+            -webkit-text-fill-color: transparent;
+            background: -webkit-linear-gradient(90deg, #FF8B00, #F4CF1B);
+            -webkit-background-clip: text;
+
+            @media(max-width:1399px) {
+                font-size: 16px;
+            }
+        }
+    }
+    .loadMoreBtn{
+        background: linear-gradient(180deg, #f5d51a -16.15%, #f4931f 88.35%);
+        border: 0;
+        border-radius: 30px;
+        color: #fff;
+        font-size: 17px;
+        font-weight: 500;
+        padding: 10px 20px;
+        display: table;
+        margin: 30px auto 0px auto;
+        @media(max-width:1399px){
+            font-size: 16px;
+        }
+    }
+}
